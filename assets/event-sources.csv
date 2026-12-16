@@ -1,0 +1,20 @@
+tier,name,url,scope,handling
+official,CES program,https://www.ces.tech/schedule/,Public schedule,Check exact year and track access
+official,CES hours,https://www.ces.tech/plan-your-visit/dates-and-hours,Show and Media Days,Official dates and badge context
+official,CES Foundry,https://www.ces.tech/explore-ces/ces-foundry/,AI and founders,Confirm track and room on session page
+official,C Space,https://www.ces.tech/explore-ces/maps-and-locations/c-space-campus/,Media and audiences,Check campus and official session access
+platform,Luma CES calendar,https://luma.com/ces,CES side events,Open organizer listing for final details
+platform,Luma Las Vegas AI,https://luma.com/discover/las-vegas/ai,AI and meetups,Set edition date window
+platform,Eventbrite Las Vegas tech,https://www.eventbrite.com/d/nv--las-vegas/tech-events/,Local tech listings,Search CES and use custom dates
+platform,Eventbrite Las Vegas conferences,https://www.eventbrite.com/d/nv--las-vegas/technology-conference/,Local conferences,Open specific organizer ticket page
+platform,Partiful Las Vegas Explore,https://partiful.com/explore/l/las-vegas-nv/events,Public opt-in events,Use date filters and site search; private links excluded
+independent,CES Party List,https://cespartylist.com/,Parties mixers official and unofficial,Verify organizer
+independent,Conference Parties,https://conferenceparties.com/,Conference parties,Open matching edition
+independent,EventAfter,https://www.eventafter.com/ces-2027,2027 side events,Verify organizer
+independent,Clandestine Little Black Book,https://lbb.clandestine-events.com/ces/events/,Calendar and map,Verify current edition and organizer
+independent,Founders Bay,https://foundersbay.com/calendars/ces,Founders and investors,Verify organizer
+independent,CESPass,https://cespass.com/party-list,Parties and event leads,Verify organizer
+independent,Network in Vegas,https://networkinvegas.com/event/ces/,Local calendar and parties,Verify current edition and organizer
+independent,Yorkseed,https://list.yorkseed.co/ces-2027-side-events/,2027 curated events,Refresh edition each year
+independent,CES.LIVE,https://ces.live/events,Bilingual event discovery,Verify current edition and organizer
+independent,Find Events,https://findevents.here/conferences/ces-2027,2027 side events,Refresh edition each year

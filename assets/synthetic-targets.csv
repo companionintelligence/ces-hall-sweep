@@ -1,0 +1,3 @@
+id,name,objective,campus,hall,booth,evidence,source_url,checked_date,owner,start,end,action
+demo-1,Example Edge Systems,partnership,Example Campus,Hall A,1001,tentative,,,Hardware lead,2030-01-08T10:00:00-08:00,2030-01-08T10:20:00-08:00,drafted
+demo-2,Example Audio Lab,demo,Example Campus,Hall A,,unknown,,,Community lead,,,uncontacted
